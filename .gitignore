@@ -1,0 +1,9 @@
+# NASA data (download separately, see README)
+data/
+*.mat
+# MATLAB parts, kept local
+matlab/
+results_matlab/
+# Python caches
+__pycache__/
+.pytest_cache/
